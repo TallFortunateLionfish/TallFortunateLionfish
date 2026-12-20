@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey folks, I'm TallFortunateLionfish
 
-<!--
-**TallFortunateLionfish/TallFortunateLionfish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · learning Croatian & Slovak
 
-Here are some ideas to get you started:
+**Things I build with:** R, OCaml, TypeScript & Node.js, Kotlin & Android, Lua
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I think naming things is the hard part.
+
+### About me
+
+- 🌱 Learning Lithuanian and Serbian
+- 📍 Based in Karachi, Pakistan
+
+_Always happy to talk shop._
